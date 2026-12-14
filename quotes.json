@@ -1,7 +1,7 @@
 {
-  "version": 6,
+  "version": 7,
   "schemaVersion": 1,
-  "updatedAt": "2026-10-28T19:13:12.041Z",
+  "updatedAt": "2026-12-28T19:13:12.041Z",
   "categories": [
     {
       "id": "1",
@@ -3855,6 +3855,11 @@
           "id": "20-26",
           "text": "Duada tekrar, zikirde tezkâr, davette te'kid lâzımdır.",
           "source": "Mesnevi-i Nuriye, Şu'le - 240"
+        },
+             {
+          "id": "20-27",
+          "text": "Kusur etse, istiğfar etmeli.",
+          "source": "Sözler - 22"
         }
       ]
     },
