@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 8,
   "schemaVersion": 1,
   "updatedAt": "2026-12-28T19:13:12.041Z",
   "categories": [
@@ -1008,6 +1008,11 @@
           "id": "3-63",
           "text": "Dünyanın bin sene mes’udane hayatı, bir saat hayatına mukabil gelmeyen cennet hayatının ve o cennet hayatının dahi bin senesi, bir saat rü’yet-i cemaline mukabil gelmeyen bir Cemil-i Zülcelal’in daire-i rahmetine ve mertebe-i huzuruna gidiyorsun.",
           "source": "Mektunat 21. Mektup"
+        },
+        {
+          "id": "3-64",
+          "text": "Fâniyim, fâni olanı istemem. Âcizim, âciz olanı istemem. Ruhumu Rahman'a teslim eyledim, gayr istemem. İsterim fakat bir yâr-ı bâki isterim.Zerreyim fakat bir şems-i sermed isterim. Hiç-ender hiçim fakat bu mevcudatı umumen isterim.",
+          "source": "Sözler 243.sh - Risale-i Nur"
         }
       ]
     },
